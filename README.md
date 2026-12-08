@@ -1,4 +1,4 @@
-# DeFi StableCoin (DSC)
+﻿# DeFi StableCoin (DSC)
 
 Overcollateralized, DAI-style USD stablecoin with liquidations, Chainlink AggregatorV3 price feeds, and Foundry coverage (unit + fuzz + invariants).
 
@@ -10,7 +10,7 @@ Repo: [github.com/DiegoCascavita/defi-stablecoin](https://github.com/DiegoCascav
 
 [![Cascade demo](./media/demo-poster.jpg)](https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4)
 
-Cascade product walkthrough (English slides + narration). Click the preview to open the full .mp4 (GitHub Release asset — not committed to this repo).
+Updated Cascade product walkthrough (English demo). Click the preview to open the full .mp4 (GitHub Release asset — not committed to this repo).
 
 
 ---
