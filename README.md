@@ -8,13 +8,10 @@ Repo: [github.com/DiegoCascavita/defi-stablecoin](https://github.com/DiegoCascav
 
 ## Demo
 
-<video controls width="100%">
-  <source src="https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4" type="video/mp4">
-</video>
+[![Cascade demo](./media/demo-poster.jpg)](https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4)
 
-Cascade product walkthrough (English slides + narration). Hosted as a GitHub Release asset — not committed to this repo.
+Cascade product walkthrough (English slides + narration). Click the preview to open the full .mp4 (GitHub Release asset — not committed to this repo).
 
-[Download .mp4](https://github.com/DiegoCascavita/defi-dapp/releases/download/cascade-demo-en-slides/cascade-demo-en-slides.mp4)
 
 ---
 
